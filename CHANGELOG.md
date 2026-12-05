@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.0a1](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/tree/0.3.0a1) (2026-12-05)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/compare/0.2.5a4...0.3.0a1)
+
+**Merged pull requests:**
+
+- feat\(locale\): require a Fuster name form for the quote, who and lifespan intents [\#86](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/pull/86) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.2.5a4](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/tree/0.2.5a4) (2026-10-28)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/compare/0.2.5a3...0.2.5a4)
