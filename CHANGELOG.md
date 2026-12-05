@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1a1](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/tree/0.3.1a1) (2026-12-05)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/compare/0.3.0a1...0.3.1a1)
+
+**Merged pull requests:**
+
+- fix\(kab\): drop Localize export prefixes in skill.json [\#91](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/pull/91) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.0a1](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/tree/0.3.0a1) (2026-12-05)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/compare/0.2.5a4...0.3.0a1)
