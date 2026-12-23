@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.1a2](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/tree/0.3.1a2) (2026-12-23)
+
+[Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/compare/0.3.1a1...0.3.1a2)
+
+**Merged pull requests:**
+
+- test: expect the bare intent name in ovos.intent.matched [\#93](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/pull/93) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.1a1](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/tree/0.3.1a1) (2026-12-05)
 
 [Full Changelog](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/compare/0.3.0a1...0.3.1a1)
