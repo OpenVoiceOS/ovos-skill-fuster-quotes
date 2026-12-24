@@ -12,7 +12,7 @@ An OpenVoiceOS skill that says quotes of Joan Fuster and answers who he was, whe
 | `pyproject.toml` | Package metadata, dependencies and the `ovos.plugin.skill` entry point |
 | `version.py` | The version, which the release workflows write |
 | `test/unittests/` | Plugin discovery, skill loading, locale parity and required words |
-| `test/end2end/` | Intent routing with ovoscope, and one utterance file for each language |
+| `test/end2end/` | Intent routing with ovoscope, a golden utterance file for each language and a negative utterance file for most languages |
 | `docs/` | User documentation, checked by `docs/check_examples.py` |
 
 ## Commands

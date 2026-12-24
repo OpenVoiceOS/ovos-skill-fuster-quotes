@@ -31,7 +31,7 @@ In English the words for a quote request are `fuster`, `fusters`, `fusterian` an
 
 Each language except Kabyle also has a `fuster_quotes.blacklist` file for the quote intent.
 A request that contains one of its phrases does not match the quote intent.
-In English the phrases are `fuster live` and `fuster alive`, so a question about his life does not get a quote.
+In English the phrases are `fuster live` and `fuster alive`, so "when did Fuster live" does not get a quote.
 
 `ovos-workshop` 9.10.0a1 or a later release reads the `.required` files.
 The skill sends both lists with its intent registration, and the intent pipeline plugin applies them.
