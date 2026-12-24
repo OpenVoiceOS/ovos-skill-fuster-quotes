@@ -1,0 +1,16 @@
+{
+  "skill_id": "ovos-skill-joan-fuster.openvoiceos",
+  "source": "https://github.com/OpenVoiceOS/ovos-skill-joan-fuster",
+  "name": "Awalen n Yuwan Fuster",
+  "description": "Awal n wass n Fuster",
+  "examples": [
+    "Ini-yi-d anzi n Fuster",
+    "Awal n wass n Fuster.",
+    "Awal n wass n Yuwan Fuster.",
+    "Ini-yi-d awal n Yuwan Fuster."
+  ],
+  "tags": [
+    "yal ass",
+    "asedhu"
+  ]
+}
