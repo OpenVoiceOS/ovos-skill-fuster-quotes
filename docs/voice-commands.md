@@ -78,7 +78,7 @@ The sentences in this table come from the sentence files of each language.
 | Swedish | `sv-SE` | "ge mig något Fusterianskt" | "vem var Joan Fuster" |
 
 Kabyle has the sentences for a quote request but no `fuster_quotes.dialog` file.
-The skill then says the text `fuster_quotes` in place of a quote.
+The skill then says the text `fuster_quotes` in place of a quote ([issue #95](https://github.com/OpenVoiceOS/ovos-skill-fuster-quotes/issues/95)).
 Kabyle has the dialog files of the other two intents.
 
 ---
