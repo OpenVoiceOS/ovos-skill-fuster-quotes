@@ -34,8 +34,12 @@ The `test/end2end` tests download intent models when the cache is empty.
 - Each locale with intents has every `.intent` file that `en-US` has (`test_locale_intent_parity.py`).
 - Each `.intent` file has a non-empty `.required` file beside it (`test_required_keywords.py`).
 - Each golden utterance contains a word of that `.required` file (`test_required_keywords.py`).
-- Each locale with intents has a `golden_utterances_<lang>.jsonl` file, and each row reaches its intent (`test_golden_utterances.py`).
-- A row of a `negative_utterances_<lang>.jsonl` file reaches no intent of the skill (`test_golden_utterances.py`).
+- Each locale with intents has a `golden_utterances_<lang>.jsonl` file (`test_golden_utterances.py`).
+- A golden row that does not reach its intent skips its test (`test_golden_utterances.py`).
+- A row of a `negative_utterances_<lang>.jsonl` file that reaches an intent of the skill also skips its test.
+- The `test/end2end` run fails when less than 80 % of its routing checks go right (`ovoscope_min_routing_rate` in `pyproject.toml`).
+- The routing checks are the golden rows, the routes of `test_intents_en_us.py` and each negative row that an intent of the skill claims.
+- `test_m2v_gate.py` does not use this rate: each of its rows must reach its intent.
 - The three `en-US` dialog files share no line, and an intent speaks only lines of its own file (`test_intents_en_us.py`).
 - The entry point `ovos-skill-fuster-quotes.openvoiceos` is discoverable (`test_plugin.py`).
 - The `en-US` locale exists (`skill-check.yml`).
